@@ -1,0 +1,20 @@
+[project]
+name = "pwcrack"
+version = "0.1.0"
+description = "Egitim/CTF amacli kaba kuvvet (brute-force) hash kirma araci"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "bcrypt>=4.0.0",
+]
+
+[project.scripts]
+pwcrack = "pwcrack.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pwcrack*"]
